@@ -18,3 +18,19 @@
 * **Upcoming Updates**
   * Sound notification for the super focused
   * Short Break timer (5 minutes)
+
+***
+
+**V.1.0.2** - Update 1.0.2 Release Notes
+* **New Feature**
+  * Audio cue when 25 minutes is completed
+
+* **Resolved Issues**
+  * Adjusted `CSS` of theme slider to line with Heading Title `Pomodoro Timer`
+  * Changes made to responsive mobile use
+  * Changes to JavaScript linting now fixed
+
+* **Upcoming Updates**
+  * Short Break timer (5 minutes)
+  * Uploading onto GitHub Pages for Initial Public Release
+
