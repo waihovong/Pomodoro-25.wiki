@@ -34,3 +34,17 @@
   * Short Break timer (5 minutes)
   * Uploading onto GitHub Pages for Initial Public Release
 
+
+***
+**V.1.0.3** - Update 1.0.3 Release Notes
+* **New Feature**
+  * Short Break Timer introduced into productivity 
+
+* **Resolved Issues**
+  * Fixed bug with `Break Timer` not starting at 5 minutes when `START` was clicked on (#3) 
+  * Fixed bug with `Reset Timer` not resetting to either `Break Timer` would always reset back to `Pomodoro` (#4)
+  * `startTimerHelper()` and `resetTimerHelper()` for calling different functions with a single button click (#5) 
+  * Fixed `CSS` with new buttons not aligning with mobile size screens
+
+* **Upcoming Updates**
+  * Uploading onto GitHub Pages for Initial Public Release
