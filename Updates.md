@@ -48,3 +48,8 @@
 
 * **Upcoming Updates**
   * Uploading onto GitHub Pages for Initial Public Release
+
+***
+**V.1.0.4** - Update 1.0.4 Release Notes
+* **New Feature**
+  * It's Live! visit the site at https://waihovong.github.io/Pomodoro-25/
