@@ -53,9 +53,6 @@
 **V.1.0.4** - Update 1.0.4 Release Notes
 * **New Feature**
   * It's Live! visit the site at https://waihovong.github.io/Pomodoro-25/
-
-***
-**V.1.0.5** - Update 1.0.5 Release Notes
 * **Resolved Issues**
   * Fixed reset timer button issues with timer going in infinite countdown
   * Timer now resets back to original pomodoro and pauses and does not automatically countdown 
