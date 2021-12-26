@@ -50,7 +50,7 @@
   * Uploading onto GitHub Pages for Initial Public Release
 
 ***
-**V.2.0.0** - Update 1.0.4 Release Notes
+**V.2.0.0** - Update 2.0.0 Release Notes
 * **New Feature**
   * It's Live! visit the site at https://waihovong.github.io/Pomodoro-25/
 * **Resolved Issues**
